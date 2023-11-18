@@ -1,4 +1,4 @@
-# Summoning
+# Summons
 
 Members can be summoned to a group chat / server channel when a specified word is said within it. Inspired by the film Beetlejuice.
 
