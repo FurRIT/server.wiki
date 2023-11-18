@@ -1,7 +1,9 @@
 # Member
+
 Member of the organization.
 
-## JSON Example
+### JSON Example
+
 ```json
 {
   "id": 69,
@@ -26,7 +28,7 @@ Member of the organization.
 }
 ```
 
-## Properties
+### Properties
 
 Property | Type | Description | Required |
 :--- | :--- | :--- | :---:
