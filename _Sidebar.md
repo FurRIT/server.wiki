@@ -8,5 +8,5 @@
   * [[Fine]]
   * [[Invite Link]]
   * [[Quote]]
-  * [[Summoning]]
-* API
+  * [[Summons]]
+* [[API]]
