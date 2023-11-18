@@ -4,6 +4,7 @@
 * Entities
   * **[[Member]]**
   * [[Event]]
+    * [Attendee](Event#attendee)
   * [[Fine]]
   * [[Invite Link]]
   * [[Quote]]
