@@ -1,1 +1,1 @@
-Welcome to the server wiki!
+The FurRIT Server stores all of the data used by user-facing applications/bots. Applications should utilize the [[API]] to create, read, update, and delete user data. The different types of data that can be stored are outlined in the [[Entities]] list.
