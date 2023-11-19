@@ -7,7 +7,6 @@ Member of the organization.
 ```json
 {
   "id": 69,
-  "email": "abc1234@rit.edu",
   "picture": "default_picture.png",
   "name": "Ritchie",
   "pronouns": "they/them/theirs",
@@ -24,6 +23,7 @@ Member of the organization.
   "startYear": "2020",
   "graduationYear": "2025",
   "role": "user",
+  "verified": "true",
   "enabled": "true"
 }
 ```
@@ -33,7 +33,6 @@ Member of the organization.
 Property | Type | Description | Required |
 :--- | :--- | :--- | :---:
 **id** | `integer<int64>` | Unique identifier for the given member. Auto-generated.<br /><br />`>= 1`<br />Example: `69` | **!**
-**email** | `String` | Email address provided by the university. Used to verify affiliation.<br /><br />`<= 256 characters`<br />Example: `abc1234@rit.edu` |
 **picture** | `String` | Profile picture filename.<br /><br />`<= 256 characters`<br />Default: `default_picture.png` | 
 **name** | `String` | Preferred name to be called by other members.<br /><br />`<= 256 characters`<br />Example: `Ritchie` | **!**
 **pronouns** | `String` | Preferred pronouns to be used by other members.<br /><br />`<= 256 characters`<br />Example: `they/them/theirs` |
@@ -50,4 +49,49 @@ Property | Type | Description | Required |
 **startYear** | `integer<int32>` | Year started at the university.<br /><br />`>= 1965`<br />`<= 2099`<br />Example: `2020` | **!**
 **graduationYear** | `integer<int32>` | Year graduated or expected to graduate from the university.<br /><br />`>= 1965`<br />`<= 2099`<br />Example: `2025` |
 **role** | `String<enum>` | Permissions role the member has when using the applications.<br />Allowed values:<ul><li>`admin`</li><li>`user`</li></ul><br />Default: `user` | **!**
+**verified** | `boolean` | Whether the member's university affiliation was verified.<br /><br />Default: `false` | **!**
 **enabled** | `boolean` | Whether the member's account is enabled for use.<br /><br />Default: `true` | **!**
+
+## Verification Code
+
+University affiliation verification codes generated for members.
+
+### JSON Example
+
+```json
+{
+  "member": {"@type": "Member"},
+  "code": "A3B2C",
+  "dateCreated": "2023-07-01"
+}
+```
+
+### Properties
+
+Property | Type | Description | Required |
+:--- | :--- | :--- | :---:
+**member** | [[Member]] | Member with a connected service. | **!**
+**code** | `String` | 5-digit Alphanumeric verification code.<br /><br />Example:`A3B2C` | **!**
+**dateCreated** | `String<date>` | Date the verification code was generated.<br /><br />Example: `2023-07-01` | **!**
+
+## Connected Service
+
+External services connected to the member's account.
+
+### JSON Example
+
+```json
+{
+  "member": {"@type": "Member"},
+  "service": "telegram",
+  "id": 123456789
+}
+```
+
+### Properties
+
+Property | Type | Description | Required |
+:--- | :--- | :--- | :---:
+**member** | [[Member]] | Member with a connected service. | **!**
+**service** | `String<enum>` | Name of the supported connected service.<br />Supported services:<ul><li>`telegram`</li><li>`discord`</li></ul> | **!**
+**id** | `integer<int64>` | User ID number of the member's account on the connected service.<br /><br />`>= 1`<br />Example: `62142069` | **!**
