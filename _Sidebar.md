@@ -3,6 +3,8 @@
 * [[Home]]
 * Entities
   * **[[Member]]**
+    * [Verification Codes](Member#verification-code)
+    * [Connected Services](Member#connected-service)
   * [[Event]]
     * [Attendee](Event#attendee)
   * [[Fine]]
