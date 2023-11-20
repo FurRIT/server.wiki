@@ -11,7 +11,7 @@ A message sent in a group chat or server saved for posterity.
   "date": "2020-03-15",
   "authoredBy": {"@type": "Member"},
   "quotedBy": {"@type": "Member"},
-  "nsfw": "false",
+  "nsfw": false,
   "messageLink": "https://t.me/c/chat_id/message_id"
 }
 ```
