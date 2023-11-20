@@ -14,17 +14,17 @@ Member of the organization.
   "species": "platypus bear",
   "aboutFursona": "They are a 400 ft tall purple platypus bear with pink horns and silver wings.",
   "birthday": "2000-06-21",
-  "birthdayShared": "true",
+  "birthdayShared": true,
   "currentResidence": "Rochester, NY",
   "hometown": "The Fire Nation",
   "dateJoined": "2020-08-15",
   "affiliation": "student",
   "major": "Computer Science",
-  "startYear": "2020",
-  "graduationYear": "2025",
+  "startYear": 2020,
+  "graduationYear": 2025,
   "role": "user",
-  "verified": "true",
-  "enabled": "true"
+  "verified": true,
+  "enabled": true
 }
 ```
 
