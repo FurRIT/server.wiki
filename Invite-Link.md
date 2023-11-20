@@ -11,7 +11,7 @@ Links to join group chats, servers, and other platforms are centrally managed.
   "description": "A group chat for those who love discussing physics.",
   "url": "https://t.me/invite_code",
   "affiliation": "member",
-  "nsfw": "false"
+  "nsfw": false
 }
 ```
 
