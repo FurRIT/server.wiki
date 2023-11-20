@@ -24,6 +24,6 @@ Property | Type | Description | Required |
 **title** | `String` | Descriptive title of the summon.<br /><br />`<= 256 characters`<br />Example: `Paw Lovers` | **!**
 **keywords** | `String[]` | String array of words that will trigger a summons<br /><br />`<= 256 characters`<br />Example: `["paws", "pawbs", "beans"]` | **!**
 **summonOn** | `integer<int32>` | Number of times a keyword needs to be mentioned to trigger a summons.<br /><br />`>= 1`<br />Default: `3` | **!**
-**cooldown** | `integer<int32>` | Minimum time between summonings in seconds. Default is 15 minutes.<br /><br />Default: `900` | **!**
-**timeLimit** | `integer<int32>` | Time limit within which a keyword must be mentioned the number of times specified by `summonOn`. Default is 1 hour.<br /><br />Default: `3600` | **!**
+**cooldown** | `integer<int32>` | Minimum time in seconds between summonings. Default is 15 minutes.<br /><br />Default: `900` | **!**
+**timeLimit** | `integer<int32>` | Time limit in seconds within which a keyword must be mentioned the number of times specified by `summonOn`. Default is 1 hour.<br /><br />Default: `3600` | **!**
 **members** | Array[ [[Member]] ] | List of members from which one is randomly selected to summon. |
