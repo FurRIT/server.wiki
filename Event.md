@@ -5,7 +5,7 @@ Social activities hosted for members of the organization to attend.
 
 ```json
 {
-  "id": "420",
+  "id": 420,
   "summery": "Field Day",
   "description": "An outing with friends at the park.",
   "location": "The Park",
