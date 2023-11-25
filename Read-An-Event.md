@@ -53,8 +53,8 @@ Successfully read event.
 
 ```json
 {
-  "status": 201
-  "message": "Successfully created event",
+  "status": 200
+  "message": "Successfully read event",
   "data": {
     "id": 420,
     "summery": "Field Day",
