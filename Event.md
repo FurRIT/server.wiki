@@ -13,7 +13,7 @@ Social activities hosted for members of the organization to attend.
   "attendees": [ {"@type": "Attendee"} ],
   "allDay": false,
   "dateTimeStart": "2023-07-01 09:30:00",
-  "dateTimeEnd": "2023-07-01 14:30:00`"
+  "dateTimeEnd": "2023-07-01 14:30:00"
 }
 ```
 
