@@ -122,7 +122,7 @@ Malformed event id provided.
 <details>
 <summary><code>401</code>: <code>UNAUTHORIZED</code></summary><br />
 
-Unauthorized attempt to view an event. Users must be authenticated, first.
+Unauthorized attempt to read an event. Users must be authenticated, first.
 
 **Content Type:** `application/json`
 
