@@ -110,7 +110,7 @@ Malformed event id provided.
     "erroneousFields": [
       {
         "name": "event-id",
-        "message": "Not a valid number."
+        "message": "Not a valid event id number."
       }
     ]
   }
