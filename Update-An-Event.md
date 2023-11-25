@@ -166,6 +166,36 @@ Unauthorized attempt to update an event. Users must be authenticated, first.
 </details>
 </details>
 
+<details>
+<summary><code>404</code>: <code>NOT FOUND</code></summary><br />
+
+Unable to find an event with the provided id.
+
+**Content Type:** `application/json`
+
+<details open>
+<summary><b>Schema</b></summary>
+
+```js
+{
+  status: Integer<int32>
+  message: String
+}
+```
+</details>
+
+<details open>
+<summary><b>JSON Response Example</b></summary>
+
+```json
+{
+  "status": 404
+  "message": "Event not found with the provided id.",
+}
+```
+</details>
+</details>
+
 ### Error
 
 <details>
