@@ -4,7 +4,7 @@ Update the specified event with the provided details.
 
 ## HTTP Request
 
-**URI:** `/event`\
+**URI:** `/event/{event-id}`\
 **Method:** `PATCH`
 
 ## Request Parameters
